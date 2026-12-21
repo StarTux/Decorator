@@ -7,7 +7,7 @@
     <version>0.1-SNAPSHOT</version>
   </parent>
 
-  <groupId>com.winthier.decorator</groupId>
+  <groupId>com.cavetale.decorator</groupId>
   <artifactId>decorator</artifactId>
   <version>0.1-SNAPSHOT</version>
 

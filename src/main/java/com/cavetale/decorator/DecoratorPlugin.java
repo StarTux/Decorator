@@ -1,4 +1,4 @@
-package com.winthier.decorator;
+package com.cavetale.decorator;
 
 import lombok.Getter;
 import org.bukkit.plugin.java.JavaPlugin;

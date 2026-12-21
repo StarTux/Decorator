@@ -1,4 +1,4 @@
-main: com.winthier.decorator.DecoratorPlugin
+main: com.cavetale.decorator.DecoratorPlugin
 
 name: Decorator
 description: Fully generate and decorate world chunks within the world border.

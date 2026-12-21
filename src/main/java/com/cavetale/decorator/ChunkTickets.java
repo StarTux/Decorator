@@ -1,4 +1,4 @@
-package com.winthier.decorator;
+package com.cavetale.decorator;
 
 import java.util.HashMap;
 import java.util.Map;

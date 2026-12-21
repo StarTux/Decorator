@@ -1,4 +1,4 @@
-package com.winthier.decorator;
+package com.cavetale.decorator;
 
 import java.util.ArrayList;
 import java.util.HashSet;

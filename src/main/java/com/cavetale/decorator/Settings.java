@@ -1,4 +1,4 @@
-package com.winthier.decorator;
+package com.cavetale.decorator;
 
 import lombok.Value;
 import org.bukkit.configuration.file.FileConfiguration;

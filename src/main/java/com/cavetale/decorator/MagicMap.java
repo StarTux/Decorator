@@ -1,4 +1,4 @@
-package com.winthier.decorator;
+package com.cavetale.decorator;
 
 import org.bukkit.Bukkit;
 import org.bukkit.World;
