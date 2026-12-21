@@ -21,7 +21,7 @@ final class MagicMap {
         default -> null;
         };
         if (displayName == null) return;
-        dispatch("magicmap displayname set " + world.getName() + " " + displayName);
+        dispatch("magicmap worlds displayname set " + world.getName() + " " + displayName);
     }
 
     static void renderRegion(final World world, final Vec region) {
