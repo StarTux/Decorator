@@ -9,8 +9,8 @@ import org.bukkit.event.Event;
 import org.bukkit.event.HandlerList;
 
 /**
- * Will be called for every in the todo.postWorlds list, once per
- * tick, until not cancelled.
+ * Called after every pass of a world, once per tick, until not
+ * cancelled.
  */
 @RequiredArgsConstructor
 public final class DecoratorPostWorldEvent extends Event implements Cancellable {

@@ -1,7 +1,7 @@
 main: com.winthier.decorator.DecoratorPlugin
 
 name: Decorator
-description: Populate world chunks by teleporting players around.
+description: Fully generate and decorate world chunks within the world border.
 version: 0.1
 api-version: '26.3'
 
@@ -16,14 +16,12 @@ commands:
     aliases: [ dec ]
     description: Decorator
     usage: |-
-      /dec init <WORLD> (all)
+      /dec init <WORLD> [all]
       /dec reload - Reload config
-      /dec pause - Pause generation
+      /dec pause - Toggle pause
       /dec save - Save todo and world
       /dec cancel - Cancel generation
       /dec info - Print generator info
-      /dec fake - Spawn fake player
-      /dec players - Print player info
       /dec shutdown - Schedule shutdown
     permission: decorator.decorator
 

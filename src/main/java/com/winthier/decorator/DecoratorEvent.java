@@ -7,11 +7,12 @@ import org.bukkit.event.Event;
 import org.bukkit.event.HandlerList;
 
 /**
- * Called when the decorator considers a chunk for decoration.
- * Every chunk in the generated world is intended to be called exactly
- * once, after it has been fully populated.
+ * Called once per pass for every chunk within the world border, after
+ * it has been fully generated.  The 8 neighboring chunks are loaded
+ * as well.
  *
- * Invocation should go along with chunks.remove() in DecoratorPlugin.
+ * In the rare event of a crash, chunks decorated since the last save
+ * of todo.json will receive this event again.
  */
 @RequiredArgsConstructor
 public final class DecoratorEvent extends Event {
