@@ -23,7 +23,7 @@ Each world in `todo.json` may be decorated in several passes.  The `DecoratorEve
 With `allChunks` unset, only chunks which were not fully generated before decorating started receive the `DecoratorEvent`.  This only makes sense for a single pass.
 
 ## Configuration
-- `concurrent-chunks` - How many chunks to generate at the same time.
+- `concurrent-chunks` - How many chunks to generate and decorate at the same time.  Chunks are worked row by row within each region, so with at least 64, two region rows are in progress at once and neighboring chunks stay loaded instead of being loaded repeatedly.
 - `memory-threshold` - Pause when less memory is free, in MiB.
 - `memory-wait-time` - How long to pause, in seconds.
 - `batch-mode` - Automatic shutdowns, see above.

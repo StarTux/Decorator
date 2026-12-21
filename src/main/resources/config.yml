@@ -1,4 +1,4 @@
-concurrent-chunks: 16 # Chunks being generated and decorated at the same time
+concurrent-chunks: 64 # At least two region rows, so neighboring chunks stay loaded
 memory-threshold: 32 # In MiB
 memory-wait-time: 30 # In seconds
 batch-mode: false # Automatic shutdowns and such
